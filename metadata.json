@@ -1,0 +1,7 @@
+{
+  "name": "Net Hunter Extreme",
+  "description": "Enterprise Network, CCTV, and Server Monitoring Tool Suite by Legacy Code Inc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
